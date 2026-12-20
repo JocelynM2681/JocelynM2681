@@ -1,97 +1,46 @@
 # Hi, I'm Jocelyn! 👋
 
-### Computer Science Student | Software Development | AI/ML
+**Computer Science @ CSUF '27 | Software Development & AI/ML**
 
-🎓 California State University, Fullerton — Expected Graduation: Summer 2027
-
-I'm a computer science student passionate about building practical software applications, exploring artificial intelligence, and solving real-world problems through technology.
-
-- 🔬 Undergraduate Researcher in Multi-Agent Reinforcement Learning
-- 💻 SHPE CSUF Webmaster
-- 📱 Mobile and Web Application Developer
-- 🌱 Seeking Summer 2027 technical internship opportunities
-
-## Technical Skills
-
-**Programming:** Python, JavaScript, TypeScript, HTML, CSS
-
-**Web & Mobile:** React, React Native, Next.js, Expo, Tailwind CSS, Streamlit
-
-**Backend:** Supabase, PostgreSQL, CRUD Operations
-
-**AI & Machine Learning:** scikit-learn, Naive Bayes, NLP, TF-IDF, Reinforcement Learning
-
-**Data & Visualization:** pandas, NumPy, Matplotlib, SPSS
-
-**Developer Tools:** Git, GitHub, Figma, VS Code
+Undergraduate AI researcher, SHPE Webmaster, and aspiring software engineer. Currently seeking Summer 2027 internships.
 
 ## Featured Projects
 
-### 📱 Ascend — Senior Capstone Fitness Application
+### 📱 Ascend — Senior Capstone
+Developed workout management, progress charts, and streak tracking for a gamified fitness application.
 
-A cross-platform gamified fitness application designed to encourage consistent exercise through workout tracking, achievements, XP rewards, and activity streaks.
+**26 commits | 10 merged pull requests**
 
-**My contributions:**
-- Developed workout logging and searchable workout history.
-- Integrated frontend features with Supabase backend services.
-- Implemented eight-week progress charts and a monthly streak calendar.
-- Contributed 26 commits and 10 merged pull requests.
+React Native · Expo · TypeScript · Supabase
 
-**Tech Stack:** React Native, Expo, TypeScript, Supabase, Figma
+[Repository](https://github.com/neomorrison/CPSC491-Project) | [Live Demo](https://neomorrison.github.io/CPSC491-Project/)
 
-[View Repository](https://github.com/neomorrison/CPSC491-Project)
+### 🤖 SpamGuard AI
+Developed an interactive dashboard and integrated a Naive Bayes email classifier with 97.61% team model test accuracy.
 
-### 🤖 SpamGuard AI — Machine Learning Email Classifier
-
-An intelligent email classification application using TF-IDF and Multinomial Naive Bayes.
-
-**Team Model Results:**
-- Accuracy: 97.61%
-- F1-score: 96.12%
-- Evaluated on 1,211 held-out test emails
-
-**My contributions:**
-- Designed the UI prototype in Figma.
-- Developed an interactive Streamlit dashboard.
-- Integrated a trained machine learning pipeline.
-- Implemented low-confidence prediction warnings.
-- Built model evaluation visualizations.
-
-**Tech Stack:** Python, scikit-learn, pandas, Streamlit, Matplotlib, Joblib
+Python · scikit-learn · Streamlit · pandas
 
 ### 🌐 SHPE CSUF Website
+Website maintenance, frontend development, and collaborative GitHub workflows.
 
-Contributing to the development and maintenance of the Society of Hispanic Professional Engineers chapter website.
+React · Next.js · Tailwind CSS
 
-**My contributions:**
-- Maintain and update website content.
-- Improve frontend layouts and visual consistency.
-- Collaborate through GitHub pull requests.
+[Repository](https://github.com/adriancancode/shpe-csuf)
 
-**Tech Stack:** Next.js, React, Tailwind CSS, GitHub
+## Technical Toolkit
 
-[View Repository](https://github.com/adriancancode/shpe-csuf)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## Undergraduate Research
-
-### Design-Is-All Lab — CSUF
-
-Researching multi-agent reinforcement learning for autonomous manufacturing and decentralized scheduling.
-
-- Conduct reinforcement learning simulation experiments.
-- Analyze scheduling performance and experiment results.
-- Presented research at SCCUR 2026.
-
-## Awards & Recognition
-
-- IBM Linda Sanford Women's Technical Advancement Scholarship (2025, 2026)
-- John Browning Memorial Scholarship (2026)
-- Arnold Guittard Nacar Book Scholarship (2026)
-- Edison STEM Scholarship
-- Student of Distinction Award (2024)
-
-## Let's Connect
+## Connect
 
 [LinkedIn](https://linkedin.com/in/jocelynmendozaca/)
 
-Open to internship opportunities in software engineering, mobile development, and artificial intelligence.
